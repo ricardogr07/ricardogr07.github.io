@@ -115,6 +115,7 @@ export const projects: PortfolioProject[] = [
     slug: 'reposage',
     title: 'RepoSage: AI-Assisted Repository Audit Tool',
     repo: 'https://github.com/ricardogr07/reposage',
+    docsUrl: 'https://ricardogr07.github.io/reposage/',
     pypiUrl: 'https://pypi.org/project/reposage/',
     marketplaceUrl: 'https://github.com/marketplace/actions/reposage-audit',
     visibility: 'public',
